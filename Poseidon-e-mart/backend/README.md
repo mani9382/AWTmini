@@ -1,0 +1,1 @@
+Express/Mongoose API. Copy `.env.example` to `.env`, configure MongoDB, run `npm install`, `npm run seed`, then `npm run dev`.

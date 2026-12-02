@@ -1,0 +1,1 @@
+React + Vite storefront. Configure `VITE_API_URL` using `.env` (see `.env.example`). Run `npm install` then `npm run dev`.
